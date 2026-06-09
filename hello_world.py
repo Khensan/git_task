@@ -1,2 +1,2 @@
 print("Hello World!!")
-print("YES")
+print(6)
